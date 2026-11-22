@@ -72,24 +72,25 @@ const Experience = () => {
 
   const data = [
     {
-      role: "Warehouse Operations Associate",
+      role: "Data Analyst",
       company: "DHL Supply Chain",
       location: "Melbourne, VIC",
-      duration: "Apr 2026 – Present",
+      duration: "Jan 2026 – Present",
       details: [
-        "Perform inbound and outbound warehouse activities, including receiving, put-away, picking, packing and order checking.",
-        "Process customer returns and support accurate inventory updates and stock movements within warehouse systems.",
-        "Handle consignment processing and related warehouse transactions, ensuring accurate system records and operational documentation.",
-        "Conduct stocktakes, cycle counts and inventory checks to reconcile physical stock against WMS records.",
-        "Identify stock discrepancies and inventory exceptions, supporting accurate inventory data and efficient warehouse operations.",
-        "Collaborate with warehouse teams to maintain order accuracy, inventory integrity and operational productivity.",
+        "Collected, cleaned, transformed and analyzed datasets using Microsoft Excel, SQL and Power BI to support business reporting and decision-making.",
+        "Utilized advanced Excel functions, including XLOOKUP, SUMIFS, COUNTIFS, IFERROR and Pivot Tables, to analyze data, calculate KPIs and prepare operational reports.",
+        "Developed interactive Power BI dashboards and reports to monitor KPIs, business performance, trends and operational metrics.",
+        "Used Power Query to extract, clean, transform, merge and prepare data from multiple sources for analysis and reporting.",
+        "Created DAX measures to calculate business metrics, percentages, performance comparisons and period-over-period trends.",
+        "Conducted data validation, quality checks and reconciliation to identify missing records, duplicates, inconsistencies and discrepancies across datasets.",
+        "Analyzed historical and current data to identify trends, patterns, anomalies, performance variations and potential improvement opportunities.",
       ],
     },
     {
       role: "Junior Business and Data Analyst",
       company: "Builders Academy Australia",
       location: "Melbourne, VIC",
-      duration: "Mar 2025 – May 2025",
+      duration: "Mar 2025 – Nov 2025",
       details: [
         "Extracted, cleaned and analyzed business data using SQL, Advanced Excel and Pivot Tables to support operational reporting.",
         "Prepared daily, weekly and monthly reports covering registrations, enrollments, orientations, transfers and re-engagement activity.",
