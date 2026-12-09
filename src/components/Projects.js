@@ -109,48 +109,37 @@ const Projects = () => {
 
   const projects = [
     {
-      name: "SQL Business Analysis – Sales & Customer Performance",
-      tags: "SQL | PostgreSQL | Data Analysis",
+      name: "Beverage Retail Sales & Profitability Dashboard (new)",
+      tags: "Power BI | Power Query | DAX | Excel",
       description:
-        "A SQL portfolio project analyzing customer, order, product and category data to answer business questions and identify sales patterns.",
+        "An interactive Power BI dashboard that combines sales data from 4 retailers to compare revenue, operating margin and payment and delivery times across regions, states, brands and delivery companies.",
       points: [
-        "Analyzed customer distribution and order activity.",
-
-        "Evaluated product quantities and category-level sales.",
-
-        "Identified high-value orders and customer sales performance.",
-
-        "Used CASE statements to classify products by price.",
-
-        "Calculated sales metrics using SQL aggregations.",
-
-        "Checked data quality by identifying customers without associated orders.",
+        "Cleaned and combined datasets from 4 retailers with different layouts in Power Query, standardizing dates, currency values and column names into one model of 3,750 rows.",
+        "Analyzed 6 beverage brands by revenue, operating margin and days to payment and delivery.",
+        "Built DAX measures and filters by region, state, brand and delivery company.",
+        "Finding: the West region had the highest operating margin.",
       ],
       projectType: "Personal portfolio project",
-      tech: "SQL, Joins, Aggregations, GROUP BY, HAVING, CASE Statements, Data Quality Checks",
-      link: "https://lnkd.in/p/gGf5ECGP",
+      tech: "Power BI, Power Query, DAX, Data Modelling, Data Cleaning, KPI Reporting",
+      link: "https://imgur.com/a/uvxvEPE",
       viewText: "View SQL Project →",
     },
     {
-      name: "Power BI Sales Analysis Dashboard",
-      tags: "Microsoft Power BI | Data Visualization | KPI Reporting",
+      name: "Global Billionaires Analysis (new)",
+      tags: "Power BI | Excel | Data Cleaning",
       description:
-        "An interactive Power BI dashboard designed to monitor sales performance, explore trends and present key business metrics to support data-driven decisions.",
+        "An analysis of how wealth is spread across industries, countries and ages, using billionaire data combined with country economic indicators.",
       points: [
-        "Created KPI visuals for sales, profit, quantity and discounts.",
-
-        "Analyzed sales trends and performance over time.",
-
-        "Compared product and category performance.",
-
-        "Explored geographic sales patterns.",
-
-        "Used interactive filters to support deeper analysis.",
+        "Cleaned and prepared data on 480 billionaires across 39 countries, fixing mixed date formats and text-formatted currency values.",
+        "Combined it with country indicators such as GDP, tax rate and life expectancy.",
+        "Compared billionaires by industry, age and self-made status.",
+        "Finding: 190 self-made billionaires in the US.",
       ],
       projectType: "Personal portfolio project",
-      tech: "Power BI, Data Visualization, KPI Reporting, Dashboard Development, Business Intelligence",
+      tech: "Power BI, Excel, Data Cleaning, Data Modelling, Data Visualization",
       link: "https://lnkd.in/p/gFh3_V7R",
-      viewText: "View Dashboard →",
+    //   viewText: "View Dashboard →",
+      viewText: ""
     },
     {
       name: "Power BI Air Quality Analysis Dashboard",
@@ -159,14 +148,11 @@ const Projects = () => {
         "A data visualization project exploring air-quality indicators across cities to compare pollution levels and identify trends through interactive reporting.",
       points: [
         "Analyzed average CO, NO, SO₂ and PM2.5 measurements.",
-
         "Explored air-quality trends and differences across locations.",
-
         "Compared indicators using charts and visual summaries.",
-
         "Used geographic visuals to explore location-based patterns.",
-
         "Added city filters for interactive analysis.",
+        "Analyzed 29,531 rows of air-quality data from cities across India; found Ahmedabad was the most polluted city and Coimbatore the least polluted.",
       ],
       projectType: "Personal portfolio project",
       tech: "Power BI, Data Visualization, Trend Analysis, Geographic Analysis, Interactive Dashboards",
@@ -177,25 +163,56 @@ const Projects = () => {
       name: "Excel Operational Reporting - Builders Academy Australia",
       tags: "Microsoft Excel | Pivot Tables | Operational Reporting",
       description:
-        "A practical reporting example based on my Junior Business & Data Analyst internship at Builders Academy Australia, involving recurring operational reports used to monitor registrations, enrollments and other business activities.",
+        "A practical reporting example based on my Junior Business & Data Analyst role at Builders Academy Australia, involving recurring operational reports used to monitor registrations, enrollments and other business activities.",
       points: [
+        "11 recurring reports: 5 daily, 3 weekly and 3 monthly.",
         "Prepared daily occurrence and orientation reports.",
-
         "Supported daily enrolment and registration reporting.",
-
         "Maintained active transfer reports.",
-
         "Prepared weekly conversion and registration reports.",
-
         "Supported monthly registration and re-engagement reporting.",
-
         "Applied data validation and quality checks to improve reporting accuracy.",
       ],
       projectType: "Work experience evidence",
       tech: "Advanced Excel, Pivot Tables, Operational Reporting, Data Validation, Data Quality Checks, VETtrak, VETEnrol",
-      note: "This project is based on internship experience.",
+      note: "This project is based on my work experience.",
       link: "https://lnkd.in/p/g36ftpJy",
       viewText: "View Reporting →",
+    },
+    {
+      name: "SQL Business Analysis – Sales & Customer Performance",
+      tags: "SQL | PostgreSQL | Data Analysis",
+      description:
+        "A SQL portfolio project analyzing customer, order, product and category data to answer business questions and identify sales patterns.",
+      points: [
+        "Analyzed customer distribution and order activity.",
+        "Evaluated product quantities and category-level sales.",
+        "Identified high-value orders and customer sales performance.",
+        "Used CASE statements to classify products by price.",
+        "Calculated sales metrics using SQL aggregations.",
+        "Checked data quality by identifying customers without associated orders.",
+      ],
+      projectType: "Personal portfolio project",
+      tech: "SQL, Joins, Aggregations, GROUP BY, HAVING, CASE Statements, Data Quality Checks",
+      link: "https://lnkd.in/p/gGf5ECGP",
+      viewText: "View SQL Project →",
+    },
+    {
+      name: "Power BI Sales Analysis Dashboard",
+      tags: "Microsoft Power BI | Sales Data | Data Visualization",
+      description:
+        "An interactive Power BI dashboard designed to monitor sales performance, explore trends and present key business metrics to support data-driven decisions.",
+      points: [
+        "Created KPI visuals for sales, profit, quantity and discounts.",
+        "Analyzed sales trends and performance over time.",
+        "Compared product and category performance.",
+        "Explored geographic sales patterns.",
+        "Used interactive filters to support deeper analysis.",
+      ],
+      projectType: "Personal portfolio project",
+      tech: "Power BI, Data Visualization, KPI Reporting, Dashboard Development, Business Intelligence",
+      link: "https://lnkd.in/p/gFh3_V7R",
+      viewText: "View Dashboard →",
     },
   ];
 
@@ -219,7 +236,7 @@ const Projects = () => {
             <p>
               <strong>Tech:</strong> {project.tech}
             </p>
-            
+
             {project.note && (
               <p>
                 <strong>Note:</strong> {project.note}

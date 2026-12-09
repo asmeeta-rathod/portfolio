@@ -17,7 +17,7 @@ function Entrepreneurship() {
 
           <p className="business-description">
             SORA &amp; STONE is a home, wellness and lifestyle brand inspired by
-            thoughtful products and intentional living. As a co-founder, I
+            thoughtful products and intentional living. As a founder, I
             contribute to developing the brand's identity, online store and
             digital customer experience.
           </p>

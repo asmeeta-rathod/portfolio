@@ -16,7 +16,10 @@ const Hero = () => {
       <p>Based in Melbourne, Australia</p>
       <br></br>
       <p>
-        I’m a Master of Information Systems graduate with a passion for working with data and solving business problems. I enjoy using SQL, Power BI and Excel to analyze information, create meaningful reports and help businesses make better decisions and improve their processes.
+        I'm a Data Analyst at DHL Supply Chain with 18+ months of experience in
+        operational reporting, and a Master of Information Systems graduate. I
+        use SQL, Power BI and Excel to turn raw data into dashboards and reports
+        that teams use to make decisions and improve their processes.
       </p>
     </section>
   );

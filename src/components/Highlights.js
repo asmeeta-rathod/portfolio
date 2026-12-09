@@ -10,11 +10,13 @@ const Highlights = () => {
   //   ];
 
   const items = [
-    "Hands-on experience in operational data analysis and reporting",
-    "SQL, Power BI and Advanced Excel",
-    "Daily, weekly and monthly reporting experience",
+    "Data Analyst at DHL Supply Chain (Jan 2026 – present)",
+    "Moved DHL order recording from paper to Excel, cutting the task from about 2 hours to about 5 minutes",
+    "11 recurring operational reports delivered to senior leadership and managers at Builders Academy Australia",
+    "SQL, Power BI, Power Query, DAX and Advanced Excel",
     "Data validation, reconciliation and quality checks",
-    "Master of Information Systems graduate",
+    "Master of Information Systems, CQUniversity",
+    "Full work rights in Australia",
   ];
 
   return (
